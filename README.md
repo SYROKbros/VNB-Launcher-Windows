@@ -1,2 +1,14 @@
-# VNB-Launcher-Windows
-VNB Launcher для Windows · сборки VanillaBombila
+# VNB Launcher · VanillaBombila
+
+## [Скачать VNB Launcher для Windows](https://github.com/SYROKbros/VNB-Launcher-Windows/releases/latest/download/VNBLauncherSetup.exe)
+
+**Вход через Telegram пока недоступен.** При проверке сервер входа вернул HTTP 404. Установить лаунчер и проверить файлы игры можно уже сейчас. Войти в игру через лаунчер пока не получится.
+
+1. Запустите **VNBLauncherSetup.exe** и нажмите **«Установить и открыть»**.
+2. В следующий раз откройте **VNB Launcher** через меню «Пуск» или ярлык на рабочем столе. Лаунчер сам проверит и установит обновления.
+
+Достаточно одного установщика. Файлы `VNBLauncher.exe` и `latest.json` нужны для автообновления. Скачивать их вручную не нужно.
+
+Для установки нужны Windows 10 или 11 и .NET Framework 4.8. Для карты и кабинета нужен WebView2. Права администратора не требуются. Установщик без подписи издателя Windows, поэтому при запуске может появиться предупреждение.
+
+VanillaBombila — независимый проект. Лаунчер не является официальным продуктом Minecraft, Mojang или Microsoft.
